@@ -75,7 +75,7 @@ Anche il modello migliore spiega in media circa il 40% della variabilità: i pre
 
 ```bash
 pip install pandas numpy scikit-learn
-python pumpkins_regression.py
+python Pumpkin_Price_Prediction.py
 ```
 
 Metti `pumpkins.csv` nella stessa cartella dello script.
@@ -157,7 +157,7 @@ Even the best model explains only about 40% of the variability on average: price
 
 ```bash
 pip install pandas numpy scikit-learn
-python pumpkins_regression.py
+python Pumpkin_Price_Prediction.py
 ```
 
 Place `pumpkins.csv` in the same folder as the script.
